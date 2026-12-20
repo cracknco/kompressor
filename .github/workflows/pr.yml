@@ -127,7 +127,7 @@ jobs:
           java-version: 21
       - uses: gradle/actions/setup-gradle@50e97c2cd7a37755bbfafc9c5b7cafaece252f6e # v6.1.0
       - name: Cache test fixtures
-        uses: actions/cache@27d5ce7f107fe9357f9df03efb73ab90386fccae # v5
+        uses: actions/cache@caa296126883cff596d87d8935842f9db880ef25 # v5
         with:
           path: fixtures
           key: fixtures-${{ hashFiles('fixtures/manifest.json') }}
@@ -189,7 +189,7 @@ jobs:
           java-version: 21
       - uses: gradle/actions/setup-gradle@50e97c2cd7a37755bbfafc9c5b7cafaece252f6e # v6.1.0
       - name: Cache test fixtures
-        uses: actions/cache@27d5ce7f107fe9357f9df03efb73ab90386fccae # v5
+        uses: actions/cache@caa296126883cff596d87d8935842f9db880ef25 # v5
         with:
           path: fixtures
           key: fixtures-${{ hashFiles('fixtures/manifest.json') }}
@@ -199,7 +199,7 @@ jobs:
         run: ./scripts/fetch-fixtures.sh
       # Konan (Kotlin/Native) toolchain is not managed by setup-gradle; cache
       # separately so iOS sim tests don't re-download the compiler each run.
-      - uses: actions/cache@27d5ce7f107fe9357f9df03efb73ab90386fccae # v5
+      - uses: actions/cache@caa296126883cff596d87d8935842f9db880ef25 # v5
         with:
           path: ~/.konan
           key: konan-${{ runner.os }}-${{ hashFiles('**/libs.versions.toml') }}
