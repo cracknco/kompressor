@@ -53,7 +53,7 @@ jobs:
         with:
           distribution: temurin
           java-version: 21
-      - uses: gradle/actions/setup-gradle@50e97c2cd7a37755bbfafc9c5b7cafaece252f6e # v6.1.0
+      - uses: gradle/actions/setup-gradle@e8fca55a592a1b6a1217db26eec54c8faaf5aceb # v6.5.0
       # `--no-configuration-cache`: the `com.vanniktech.maven.publish` plugin (0.36.0)
       # still cannot serialise its signing config through Gradle 9.4's configuration
       # cache. CLAUDE.md documents this incompatibility; CRA-85 re-validated the
